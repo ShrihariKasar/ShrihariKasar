@@ -15,7 +15,7 @@
 ## 💡 About Me
 - 🎓 Pursuing **Bachelor’s in Computer Engineering**
 - 🚀 Founder & CEO of **Shyntrix Infotech**
-- 🤖 Former **AI Intern @ NetLeap IT Training and Solutions**  
+- 🤖 Former **AI Intern @ NetLeap IT Training and Solutions**
   *(Dec 2024 – Feb 2025)*
 - 💼 Built **real-world startup & client-based solutions**
 - 🌱 Exploring **AI, DevOps & scalable system design**
