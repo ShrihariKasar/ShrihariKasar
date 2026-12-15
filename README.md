@@ -1,5 +1,4 @@
-
-# 👋 Hi, I'm Shrihari Kasar
+<h1 align="center">👋 Hi, I'm Shrihari Kasar</h1>
 
 <h3 align="center">
 🚀 Founder & CEO @ Shyntrix Infotech | Software Developer | Full Stack Developer | AI Innovator
