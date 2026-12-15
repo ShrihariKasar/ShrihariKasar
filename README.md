@@ -1,15 +1,16 @@
+
 # 👋 Hi, I'm Shrihari Kasar
 
-\<h3 align="center">
+<h3 align="center">
 🚀 Founder & CEO @ Shyntrix Infotech | Software Developer | Full Stack Developer | AI Innovator
-\</h3>
+</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://twitter.com/shriharikasar07](https://twitter.com/shriharikasar07)">
-&#x20;   \<img src="[https://img.shields.io/twitter/follow/shriharikasar07?logo=twitter&style=for-the-badge](https://img.shields.io/twitter/follow/shriharikasar07?logo=twitter\&style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=shriharikasar&label=Profile%20views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=shriharikasar\&label=Profile%20views\&color=0e75b6\&style=for-the-badge)" />
-\</p>
+<p align="center">
+  <a href="https://twitter.com/shriharikasar07">
+    <img src="https://img.shields.io/twitter/follow/shriharikasar07?logo=twitter&style=for-the-badge" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=shriharikasar&label=Profile%20views&color=0e75b6&style=for-the-badge" />
+</p>
 
 ---
 
@@ -20,7 +21,7 @@
 - 💼 Currently working as **Software Developer @ IT InfraHub Technologies Private Limited**
 - ⚡ Experienced in **Full Stack Development, React.js, Django, Flask & REST APIs**
 - 🤖 Former **Artificial Intelligence Intern @ NetLeap IT Training and Solutions**
-- 🌍 Worked with international clients through remote development projects.
+- 🌍 Experienced in working with international clients through remote development projects.
 - 🧠 Interested in **Artificial Intelligence, NLP, Automation, Cloud & Scalable System Design**
 - 🌱 Building real-world software products and AI-powered solutions.
 
@@ -79,37 +80,37 @@
 
 ### 🖥️ Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,django,flask](https://skillicons.dev/icons?i=python,django,flask)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,flask" />
+</p>
 
 ### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
 ### 🤖 AI & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/NLP-412991?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/NLP-412991?style=for-the-badge\&logo=probot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/OCR-AI-blue?style=for-the-badge](https://img.shields.io/badge/OCR-AI-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Sentence_Transformers-ML-orange?style=for-the-badge](https://img.shields.io/badge/Sentence_Transformers-ML-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vector_Embeddings-AI-purple?style=for-the-badge](https://img.shields.io/badge/Vector_Embeddings-AI-purple?style=for-the-badge)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/OCR-AI-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sentence_Transformers-ML-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vector_Embeddings-AI-purple?style=for-the-badge" />
+</p>
 
 ### ☁️ Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,wordpress](https://skillicons.dev/icons?i=git,github,postman,vscode,wordpress)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,wordpress" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
 ---
 
@@ -117,21 +118,21 @@
 
 ### 🏥 1. HealersFlow – Hospital Management System
 
-\<em>React | Django | MySQL | REST API\</em>
+**Tech Stack:** React | Django | MySQL | REST API
 
-- Engineered a hospital management system used by 50+ doctors.
+- Engineered a hospital management system used by **50+ doctors**.
 - Developed appointment and subscription management functionality.
-- Built 25+ REST APIs and integrated 5+ third-party services.
+- Built **25+ REST APIs** and integrated **5+ third-party services**.
 - Implemented secure role-based authentication.
-- Reduced API response time by 40% through MySQL optimization.
+- Reduced API response time by **40%** through MySQL optimization.
 
 🔗 [View HealersFlow](http://crm.healersflow.com/)
 
 ### 🏫 2. School Management System
 
-\<em>React | Django | MySQL | REST API\</em>
+**Tech Stack:** React | Django | MySQL | REST API
 
-- Built a school ERP supporting 1,000+ students and 100+ teachers.
+- Built a school ERP supporting **1,000+ students** and **100+ teachers**.
 - Implemented role-based modules using React and Django REST APIs.
 - Integrated MySQL database management.
 - Digitized attendance, fees, examinations and administrative workflows.
@@ -140,9 +141,9 @@
 
 ### 🤖 3. FORNOVA – Documents with AI
 
-\<em>Python | NLP | Flask | MySQL | OCR\</em>
+**Tech Stack:** Python | NLP | Flask | MySQL | OCR
 
-- Processed 10,000+ documents using OCR, NLP and intelligent document parsing.
+- Processed **10,000+ documents** using OCR, NLP and intelligent document parsing.
 - Combined Sentence Transformers, RapidFuzz and vector embeddings for semantic search.
 - Developed a Flask backend for intelligent document processing.
 - Focused on optimized document processing and SME deployment.
@@ -156,7 +157,7 @@
 **B.E. in Computer Engineering**
 
 - 2023 – 2026
-- SGPA: 9.00
+- SGPA: **9.00**
 - Nashik, India
 
 ### 🎓 Sanjivani KBP Polytechnic
@@ -164,7 +165,7 @@
 **Diploma in Computer Engineering**
 
 - 2019 – 2022
-- Percentage: 80.74%
+- Percentage: **80.74%**
 - Kopargaon, India
 
 ---
@@ -179,22 +180,44 @@
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ShrihariKasar&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=ShrihariKasar\&show_icons=true\&theme=tokyonight)" height="160" />
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ShrihariKasar&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=ShrihariKasar\&theme=tokyonight)" height="160" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShrihariKasar&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShrihariKasar&theme=tokyonight" height="160" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShrihariKasar&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=ShrihariKasar\&layout=compact\&theme=tokyonight)" height="160" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShrihariKasar&layout=compact&theme=tokyonight" height="160" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://twitter.com/shriharikasar07](https://twitter.com/shriharikasar07)">     \<img src="[https://skillicons.dev/icons?i=twitter](https://skillicons.dev/icons?i=twitter)" />   \</a>   \<a href="[https://www.linkedin.com/in/shrihari-kasar-94b63525b/](https://www.linkedin.com/in/shrihari-kasar-94b63525b/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />   \</a>   \<a href="[https://www.instagram.com/shrihari_k96/](https://www.instagram.com/shrihari_k96/)">     \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" />   \</a>   \<a href="[https://www.youtube.com/@shriharikasar07](https://www.youtube.com/@shriharikasar07)">     \<img src="[https://skillicons.dev/icons?i=youtube](https://skillicons.dev/icons?i=youtube)" />   \</a>   \<a href="[https://www.facebook.com/profile.php/?id=100007832227172](https://www.facebook.com/profile.php/?id=100007832227172)">     \<img src="[https://skillicons.dev/icons?i=facebook](https://skillicons.dev/icons?i=facebook)" />   \</a> \</p>
+<p align="center">
+  <a href="https://twitter.com/shriharikasar07">
+    <img src="https://skillicons.dev/icons?i=twitter" />
+  </a>
+  <a href="https://www.linkedin.com/in/shrihari-kasar-94b63525b/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="https://www.instagram.com/shrihari_k96/">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
+  <a href="https://www.youtube.com/@shriharikasar07">
+    <img src="https://skillicons.dev/icons?i=youtube" />
+  </a>
+  <a href="https://www.facebook.com/profile.php/?id=100007832227172">
+    <img src="https://skillicons.dev/icons?i=facebook" />
+  </a>
+</p>
 
-\<p align="center">   \<a href="[https://shriharikasarportfolio.netlify.app/](https://shriharikasarportfolio.netlify.app/)">     🌐 Visit My Portfolio   \</a>   \<br/>   📧 shreeharikasar\@gmail.com   \<br/>   📱 +91-8605662671 \</p>
+<p align="center">
+  🌐 <a href="https://shriharikasarportfolio.netlify.app/">Visit My Portfolio</a>
+  <br/><br/>
+  📧 <a href="mailto:shreeharikasar@gmail.com">shreeharikasar@gmail.com</a>
+  <br/>
+  📱 +91-8605662671
+</p>
 
 ---
 
@@ -202,6 +225,6 @@
 
 > Building scalable AI-powered products, intelligent automation systems and impactful digital solutions that solve real-world problems.
 
-\<p align="center">
-&#x20; ⭐ \<b>Innovate. Build. Automate. Scale.\</b> ⭐
-\</p>
+<p align="center">
+  ⭐ <b>Innovate. Build. Automate. Scale.</b> ⭐
+</p>
